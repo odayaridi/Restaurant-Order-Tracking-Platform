@@ -1,0 +1,12 @@
+--- Completed Orders ---
+Order ID: 2, Customer: Rashad Aridi
+Items:
+-Coffee ($2.99)
+-Burger ($4.6)
+
+Order ID: 1, Customer: Oday Aridi
+Items:
+-Pizza ($8.99)
+-Salad ($4.49)
+-Soft Drink ($3.4)
+

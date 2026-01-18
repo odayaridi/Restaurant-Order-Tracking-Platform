@@ -1,0 +1,3 @@
+C:/Users/Oday/CLionProjects/testProj/cmake-build-debug/CMakeFiles/testProj.dir
+C:/Users/Oday/CLionProjects/testProj/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Oday/CLionProjects/testProj/cmake-build-debug/CMakeFiles/rebuild_cache.dir
